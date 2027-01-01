@@ -1,8 +1,8 @@
-%global upstream_commit 0df67917b2c09ce9833566ce2619a6555d2cd152
+%global upstream_commit d3f91f5e02c2fbc5b7be1f53f751a4ce6bd6b735
 
 Name:           material-decoration
-Version:        20261230.222013
-Release:        1.git0df6791%{?dist}
+Version:        20270101.023511
+Release:        1.gitd3f91f5%{?dist}
 Summary:        Material window decoration and configuration for KWin 6
 License:        GPL-2.0-or-later AND LGPL-2.0-or-later
 URL:            https://github.com/guiodic/material-decoration
@@ -66,6 +66,9 @@ test -f %{buildroot}%{_libdir}/qt6/plugins/org.kde.kdecoration3.kcm/materialdeco
 %{_datadir}/applications/*material*desktop
 
 %changelog
+* Fri Jan 01 2027 SENEMOS Project <mcc45tr@gmail.com> - 20270101.023511-1.gitd3f91f5
+- Update pinned upstream master to d3f91f5e02c2fbc5b7be1f53f751a4ce6bd6b735.
+
 * Thu Dec 31 2026 SENEMOS Project <mcc45tr@gmail.com> - 20261230.222013-1.git0df6791
 - Update pinned upstream master to 0df67917b2c09ce9833566ce2619a6555d2cd152.
 
